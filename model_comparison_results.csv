@@ -1,0 +1,9 @@
+city,model,MAE,RMSE
+iq,Median Baseline,7.11,12.39
+iq,Ridge (log-target),6.89,12.22
+iq,Tuned Random Forest,6.99,12.61
+iq,Tuned XGBoost,6.89,12.56
+sj,Median Baseline,20.32,31.53
+sj,Ridge (log-target),17.52,30.22
+sj,Tuned Random Forest,16.62,29.31
+sj,Tuned XGBoost,16.47,30.28
